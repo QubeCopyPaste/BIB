@@ -1,10 +1,10 @@
 # OIB: OS In Browser
 
-Boot local operating system images (`.iso`, `.img`, `.bin`) directly in your web browser.
+Boot local OS (`.iso`)'s directly in your web browser.
 
 ## Features
 - Boot compatible operating system images locally in the browser
-- Load `.iso` / `.img` files directly from your computer
+- Load `.iso` files directly from your computer
 - Adjustable virtual hardware settings (such as RAM)
 
 ## HTU - How to use

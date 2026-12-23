@@ -1,4 +1,4 @@
-# OIB — OS In Browser
+# OIB: OS In Browser
 
 Boot local operating system images (`.iso`, `.img`, `.bin`) directly in your web browser.
 

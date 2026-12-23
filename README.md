@@ -9,7 +9,7 @@ Boot local OS (`.iso`)'s directly in your web browser.
 
 ## HTU - How to use
 1. Open the GitHub Repo website in your browser.
-2. Select a compatible `.iso`, `.img`, or `.bin` file from your PC.
+2. Select a compatible `.iso` file from your PC.
 3. Configure your virtual hardware options and click **Boot**.
 
 ## Status
